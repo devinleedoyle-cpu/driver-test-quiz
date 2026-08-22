@@ -1,0 +1,1812 @@
+{
+  "version": "2026",
+  "source": "Iowa Driver's Manual",
+  "testInfo": {
+    "totalQuestions": 35,
+    "passingScore": 28,
+    "passingPercentage": 80,
+    "timeLimit": null
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "Traffic Signs",
+      "question": "What does an octagonal (eight-sided) sign indicate?",
+      "options": ["Yield", "Stop", "Speed limit ahead", "School zone"],
+      "answer": 1,
+      "explanation": "An octagonal (eight-sided) sign is always a stop sign. You must come to a complete stop at the marked stop line, or before entering the crosswalk or intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 2,
+      "category": "Traffic Signs",
+      "question": "What does a downward-pointing triangular sign indicate?",
+      "options": ["Stop ahead", "Yield", "Road ends", "Sharp curve"],
+      "answer": 1,
+      "explanation": "A downward-pointing triangular sign is a yield sign. You must slow down and be prepared to stop if necessary to yield the right-of-way to other traffic.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 3,
+      "category": "Traffic Signs",
+      "question": "A diamond-shaped sign is what type of sign?",
+      "options": ["Regulatory", "Guide", "Warning", "Information"],
+      "answer": 2,
+      "explanation": "Diamond-shaped signs are warning signs. They alert you to hazards ahead such as curves, merges, pedestrian crossings, or other road conditions.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 4,
+      "category": "Traffic Signs",
+      "question": "What does a yellow sign with a black symbol of a pedestrian indicate?",
+      "options": ["No pedestrians allowed", "Pedestrian crossing ahead", "Sidewalk ends", "School zone"],
+      "answer": 1,
+      "explanation": "A yellow diamond-shaped sign with a pedestrian symbol warns that there is a pedestrian crossing ahead. Be prepared to yield to pedestrians.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 5,
+      "category": "Traffic Signs",
+      "question": "What does a pentagon-shaped (five-sided) sign indicate?",
+      "options": ["No U-turn", "School zone or school crossing", "State park ahead", "Highway exit"],
+      "answer": 1,
+      "explanation": "A pentagon-shaped (five-sided) sign is used for school zones and school crossings. These signs are typically yellow-green and alert you to watch for children.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 6,
+      "category": "Traffic Signs",
+      "question": "What does a pennant-shaped (triangle pointing right) sign indicate?",
+      "options": ["Yield ahead", "No passing zone", "Road narrows", "Merging traffic"],
+      "answer": 1,
+      "explanation": "A pennant-shaped sign pointing to the right indicates a no-passing zone. You may not pass other vehicles in this area.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 7,
+      "category": "Traffic Signs",
+      "question": "A round (circular) yellow sign with black 'RR' indicates:",
+      "options": ["Railroad crossing ahead", "Road curves ahead", "Roundabout ahead", "Railroad station"],
+      "answer": 0,
+      "explanation": "A round yellow sign with black 'RR' is an advance warning sign for a railroad crossing ahead. Slow down and be prepared to stop.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 8,
+      "category": "Traffic Signs",
+      "question": "What does a red octagonal sign mean?",
+      "options": ["Yield", "Do not enter", "Stop", "Wrong way"],
+      "answer": 2,
+      "explanation": "A red octagonal sign is a stop sign. You must come to a complete stop and yield the right-of-way before proceeding.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 9,
+      "category": "Traffic Signs",
+      "question": "What does a white rectangular sign with black lettering indicate?",
+      "options": ["Warning", "Guide information", "Regulatory rules", "Recreation area"],
+      "answer": 2,
+      "explanation": "White rectangular signs with black lettering are regulatory signs. They indicate rules you must follow, such as speed limits or turn restrictions.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 10,
+      "category": "Traffic Signs",
+      "question": "A green rectangular sign on a highway typically indicates:",
+      "options": ["Warning of a hazard", "Direction or distance information", "Speed limit", "Hospital ahead"],
+      "answer": 1,
+      "explanation": "Green rectangular signs provide guide and directional information, such as highway exits, distances to destinations, and direction of travel.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 11,
+      "category": "Traffic Signs",
+      "question": "What does an orange diamond-shaped sign indicate?",
+      "options": ["School zone", "Construction or work zone", "Farm equipment crossing", "Falling rocks"],
+      "answer": 1,
+      "explanation": "Orange diamond-shaped signs indicate construction or work zones. Drive with extra caution and obey all posted speed limits and directions.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 12,
+      "category": "Traffic Signs",
+      "question": "What does a blue rectangular sign typically indicate?",
+      "options": ["Warning", "Service information such as gas, food, or lodging", "Speed limit", "No parking"],
+      "answer": 1,
+      "explanation": "Blue rectangular signs indicate motorist services such as gas, food, lodging, hospitals, and rest areas.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 13,
+      "category": "Traffic Signs",
+      "question": "What does a brown rectangular sign indicate?",
+      "options": ["Construction zone", "Recreation or cultural area", "Hospital", "Speed limit"],
+      "answer": 1,
+      "explanation": "Brown rectangular signs indicate recreation areas, parks, campgrounds, historical sites, and cultural areas.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 14,
+      "category": "Traffic Signs",
+      "question": "A reflective orange triangle on the back of a vehicle means:",
+      "options": ["The vehicle is carrying hazardous materials", "The vehicle is traveling 35 mph or less", "The vehicle is making frequent stops", "The vehicle has a wide load"],
+      "answer": 1,
+      "explanation": "A reflective orange triangle on the rear of a vehicle means it is traveling 35 mph or less. You may see this on farm vehicles, road maintenance equipment, or horse-drawn wagons. Reduce your speed and pass carefully.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 15,
+      "category": "Traffic Signals",
+      "question": "A flashing red traffic signal at an intersection means:",
+      "options": ["Slow down and proceed with caution", "Stop and proceed when safe, same as a stop sign", "Stop only if other vehicles are present", "Yield to traffic on your left"],
+      "answer": 1,
+      "explanation": "A flashing red signal must be treated the same as a stop sign. Come to a full stop, check for crossing vehicles and pedestrians, then proceed when the way is clear.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 16,
+      "category": "Traffic Signals",
+      "question": "What does a flashing yellow traffic signal mean?",
+      "options": ["Stop immediately", "Proceed with caution, be prepared to yield", "The signal is malfunctioning", "Pedestrians may be crossing"],
+      "answer": 1,
+      "explanation": "A flashing yellow signal means proceed with caution. Be prepared to yield to vehicles and pedestrians, and proceed only when it is safe to do so.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 17,
+      "category": "Traffic Signals",
+      "question": "A steady yellow traffic light means:",
+      "options": ["Speed up to get through the intersection", "The light is about to turn red; stop if you can do so safely", "Proceed through the intersection", "Yield to pedestrians only"],
+      "answer": 1,
+      "explanation": "A steady yellow light means the signal is about to turn red. Do not enter the intersection if you can stop safely. If you are already in the intersection, proceed through.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 18,
+      "category": "Traffic Signals",
+      "question": "A steady green arrow means:",
+      "options": ["Yield to oncoming traffic before turning", "Drivers can proceed in the direction of the arrow; oncoming traffic must stop", "Slow down and proceed with caution", "Stop before turning"],
+      "answer": 1,
+      "explanation": "A steady green arrow means drivers can proceed in the direction of the arrow. Oncoming traffic must stop. Yield to other vehicles and pedestrians already in the intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 19,
+      "category": "Traffic Signals",
+      "question": "A flashing yellow arrow means:",
+      "options": ["Turn left without stopping", "Yield to oncoming traffic and pedestrians, then turn left with caution", "Do not turn left under any circumstances", "The left turn signal is about to turn green"],
+      "answer": 1,
+      "explanation": "A flashing yellow arrow means yield to oncoming traffic and pedestrians, then turn left proceeding with caution. Oncoming traffic has a green light.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 20,
+      "category": "Traffic Signals",
+      "question": "When a traffic signal is not working (dark), you should:",
+      "options": ["Proceed without stopping", "Treat it as a four-way stop", "Speed through the intersection", "Ignore the signal and follow traffic flow"],
+      "answer": 1,
+      "explanation": "When a traffic signal is completely dark or malfunctioning, treat the intersection as a four-way stop. Come to a complete stop and proceed when it is safe.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 21,
+      "category": "Speed Limits",
+      "question": "What is the default speed limit in a residential or school district in Iowa?",
+      "options": ["20 mph", "25 mph", "30 mph", "35 mph"],
+      "answer": 1,
+      "explanation": "The default speed limit in a residential or school district in Iowa is 25 mph unless otherwise posted.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 22,
+      "category": "Speed Limits",
+      "question": "What is the maximum speed limit on rural interstate highways in Iowa?",
+      "options": ["55 mph", "65 mph", "70 mph", "75 mph"],
+      "answer": 2,
+      "explanation": "The maximum speed limit on rural interstate highways in Iowa is 70 mph for passenger vehicles.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 23,
+      "category": "Speed Limits",
+      "question": "What is the default speed limit in a suburban district in Iowa?",
+      "options": ["30 mph", "35 mph", "40 mph", "45 mph"],
+      "answer": 3,
+      "explanation": "The default speed limit in a suburban district in Iowa is 45 mph unless otherwise posted.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 24,
+      "category": "Speed Limits",
+      "question": "What is the minimum speed limit on Iowa interstates?",
+      "options": ["25 mph", "30 mph", "40 mph", "45 mph"],
+      "answer": 2,
+      "explanation": "The minimum speed on Iowa interstates is 40 mph. Vehicles that cannot go at least that fast under normal conditions are not allowed on the interstate.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 25,
+      "category": "Speed Limits",
+      "question": "When driving in rain, fog, or heavy traffic, you should:",
+      "options": ["Maintain the posted speed limit", "Drive faster to get to your destination sooner", "Reduce speed below the posted limit as needed", "Drive at whatever speed feels comfortable"],
+      "answer": 2,
+      "explanation": "You must drive at a speed that is reasonable and proper for existing conditions, even if that means going below the posted limit. Rain, fog, heavy traffic, and school zones all require reduced speed.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 26,
+      "category": "Speed Limits",
+      "question": "What happens if you drive too slowly on the interstate?",
+      "options": ["Nothing, slow driving is always safe", "You may be ticketed for impeding traffic", "You must use the left lane", "You should turn on hazard lights"],
+      "answer": 1,
+      "explanation": "Do not drive so slowly that you impede or block the normal flow of traffic. Driving too slowly is also illegal and can be as dangerous as speeding.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 27,
+      "category": "Right of Way",
+      "question": "At an all-way stop, which driver gets to proceed first?",
+      "options": ["The largest vehicle", "The driver who arrives first", "The driver on the left", "The driver going straight"],
+      "answer": 1,
+      "explanation": "At an all-way stop, the driver reaching the intersection first gets to go first (after coming to a complete stop). For vehicles arriving at the same time, the vehicle to the right gets to go first.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 28,
+      "category": "Right of Way",
+      "question": "When two vehicles arrive at an uncontrolled intersection at the same time, which driver must yield?",
+      "options": ["The driver on the right", "The driver on the left", "The driver going straight", "The driver in the larger vehicle"],
+      "answer": 1,
+      "explanation": "When two vehicles arrive at the same time at an uncontrolled intersection, the driver on the left must yield to the driver on the right.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 29,
+      "category": "Right of Way",
+      "question": "A driver turning left must yield to:",
+      "options": ["Pedestrians only", "Oncoming cars going straight", "Traffic from the right", "All vehicles behind them"],
+      "answer": 1,
+      "explanation": "Drivers turning left must yield to oncoming cars that are going straight ahead.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 30,
+      "category": "Right of Way",
+      "question": "You must yield to pedestrians:",
+      "options": ["Only at marked crosswalks", "Only when the signal says 'Walk'", "At both marked and unmarked crosswalks at intersections", "Only in school zones"],
+      "answer": 2,
+      "explanation": "You must yield or stop for pedestrians in both marked and unmarked crosswalks at intersections. An unmarked crosswalk exists at every intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 31,
+      "category": "Right of Way",
+      "question": "When entering a road from a driveway, alley, or roadside, you must:",
+      "options": ["Proceed at the speed of traffic", "Yield to vehicles already on the main road", "Sound your horn before entering", "Enter quickly to merge safely"],
+      "answer": 1,
+      "explanation": "Drivers entering a road from a driveway, alley, or roadside must yield to vehicles already on the main road.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 32,
+      "category": "Right of Way",
+      "question": "Right turns on red are permitted in Iowa:",
+      "options": ["Never", "Only on highways", "Unless there is a sign prohibiting them", "Only during daytime hours"],
+      "answer": 2,
+      "explanation": "Right turns on red are permitted unless there is a sign prohibiting them. You must come to a complete stop first and yield to pedestrians and other traffic.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 33,
+      "category": "Intersections",
+      "question": "When approaching a yield sign, you must:",
+      "options": ["Come to a complete stop always", "Slow to a reasonable speed and yield to traffic in the intersection", "Speed up to merge with traffic", "Sound your horn to alert other drivers"],
+      "answer": 1,
+      "explanation": "At a yield sign, slow to a speed reasonable for existing conditions. If required for safety, stop. Yield the right-of-way to any vehicle in the intersection or approaching closely.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 34,
+      "category": "Intersections",
+      "question": "You should not enter an intersection if you cannot clear it before the light turns red. This means:",
+      "options": ["Speed up to get through faster", "Wait behind the stop line until there is room on the other side", "Enter slowly and stop in the middle", "Ignore the rule if traffic is heavy"],
+      "answer": 1,
+      "explanation": "Do not enter an intersection unless you can clear it. If you cannot clear the intersection before the light turns red, wait behind the stop line or crosswalk.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 35,
+      "category": "Intersections",
+      "question": "A four-way stop sign means:",
+      "options": ["You can roll through the stop", "All drivers must stop and take turns proceeding", "Only traffic from the left must stop", "The intersection is a roundabout"],
+      "answer": 1,
+      "explanation": "At a four-way stop, all drivers must come to a complete stop. The first to arrive proceeds first. If two vehicles arrive simultaneously, the one on the right goes first.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 36,
+      "category": "Turning",
+      "question": "When making a right turn, you should:",
+      "options": ["Signal at least 100 feet before the turn at speeds of 45 mph or less", "Turn from the left lane", "Enter the bike lane before turning", "Ignore pedestrians in the crosswalk"],
+      "answer": 0,
+      "explanation": "Signal at least 100 feet before the turn when traveling at 45 mph or less. At speeds over 45 mph, signal at least 300 feet before the turn.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 37,
+      "category": "Turning",
+      "question": "When making a left turn, you must yield to:",
+      "options": ["Vehicles approaching from behind", "Oncoming traffic and pedestrians", "Only emergency vehicles", "Traffic in the right lane"],
+      "answer": 1,
+      "explanation": "When making a left turn, you must yield to oncoming traffic and pedestrians. Complete your turn only when it is safe to do so.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 38,
+      "category": "Turning",
+      "question": "You must signal your intention to turn:",
+      "options": ["Only at intersections", "Only at night", "At least 100 feet before turning at 45 mph or less, or 300 feet at speeds over 45 mph", "Only when other cars are present"],
+      "answer": 2,
+      "explanation": "You must signal at least 100 feet before turning at speeds of 45 mph or less, and at least 300 feet before turning at speeds over 45 mph.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 39,
+      "category": "Passing",
+      "question": "When may you pass another vehicle on the right?",
+      "options": ["Whenever you want", "Only when the vehicle ahead is turning left and there is a safe lane, or on a multi-lane road", "Only on highways", "Never"],
+      "answer": 1,
+      "explanation": "Passing on the right is legal when the vehicle ahead is making a left turn and there is a safe lane to the right, or on a multi-lane road when traffic is moving in the same direction.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 40,
+      "category": "Passing",
+      "question": "You may pass another vehicle when:",
+      "options": ["There is a solid yellow line on your side", "There is a broken yellow line on your side and it is safe", "You are on a hill", "You are approaching a curve"],
+      "answer": 1,
+      "explanation": "You may pass when there is a broken yellow line on your side, you have sufficient sight distance, and there is no sign or condition prohibiting passing.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 41,
+      "category": "Passing",
+      "question": "You should NEVER pass:",
+      "options": ["On a flat straight road", "On hills or curves where you cannot see oncoming traffic", "During daylight hours", "When there are no other cars"],
+      "answer": 1,
+      "explanation": "Never pass on hills or curves where you cannot see oncoming traffic, within 100 feet of a railroad crossing, bridge, or intersection, or in no-passing zones.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 42,
+      "category": "Passing",
+      "question": "When is it safe to return to your original lane after passing?",
+      "options": ["Immediately after passing", "When both headlights of the passed vehicle are visible in your rearview mirror", "After 5 seconds", "When you see the road is clear ahead"],
+      "answer": 1,
+      "explanation": "You may safely return to your original lane when both headlights of the passed vehicle are visible in your rearview mirror.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 43,
+      "category": "Following Distance",
+      "question": "Under normal driving conditions, what is the minimum safe following distance?",
+      "options": ["1 second", "2 seconds", "3 seconds", "5 seconds"],
+      "answer": 2,
+      "explanation": "Under normal conditions, use the 3-second rule as a minimum following distance. Pick a fixed object and count when the car ahead passes it. If you pass it before finishing the count, you are following too closely.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 44,
+      "category": "Following Distance",
+      "question": "How do you use the 3-second following distance rule?",
+      "options": ["Count to 3 after the car passes a sign", "Pick a fixed object; when the car ahead passes it, count 'one-one-thousand, two-one-thousand, three-one-thousand'", "Drive 3 car lengths behind", "Keep 300 feet of distance"],
+      "answer": 1,
+      "explanation": "Pick a fixed object ahead. When the car in front of you passes it, count 'one-one-thousand, two-one-thousand, three-one-thousand.' If you pass the object before finishing the count, you are too close.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 45,
+      "category": "Following Distance",
+      "question": "When driving in rain, at night, or towing a trailer, you should increase your following distance to:",
+      "options": ["2 seconds", "3 seconds", "4 to 6 seconds", "10 seconds"],
+      "answer": 2,
+      "explanation": "Increase your following distance to 4-6 seconds in adverse conditions such as rain, night driving, or when towing a trailer. In very bad conditions, use 6+ seconds.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 46,
+      "category": "Parking",
+      "question": "How far must you park from a fire hydrant in Iowa?",
+      "options": ["3 feet", "5 feet", "10 feet", "15 feet"],
+      "answer": 1,
+      "explanation": "You must park at least 5 feet from a fire hydrant. This ensures fire hydrants remain accessible in case of an emergency.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 47,
+      "category": "Parking",
+      "question": "How far must you park from a stop sign in Iowa?",
+      "options": ["5 feet", "10 feet", "15 feet", "20 feet"],
+      "answer": 1,
+      "explanation": "You must park at least 10 feet from a stop sign to ensure visibility for other drivers approaching the intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 48,
+      "category": "Parking",
+      "question": "How far must you park from a fire station entrance?",
+      "options": ["10 feet", "15 feet", "20 feet", "50 feet"],
+      "answer": 2,
+      "explanation": "You must park at least 20 feet from a fire station entrance to keep the entrance clear for emergency vehicles.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 49,
+      "category": "Parking",
+      "question": "How far must you park from a railroad crossing?",
+      "options": ["15 feet", "30 feet", "50 feet", "100 feet"],
+      "answer": 2,
+      "explanation": "You must park at least 50 feet from a railroad crossing to keep the tracks clear.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 50,
+      "category": "Parking",
+      "question": "When parking next to a curb, how far from the curb should your vehicle be?",
+      "options": ["Within 6 inches", "Within 12 inches", "Within 18 inches", "Within 24 inches"],
+      "answer": 2,
+      "explanation": "When parking next to a curb, your vehicle must be within 18 inches of the curb.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 51,
+      "category": "Parking",
+      "question": "When parking downhill with a curb, you should turn your wheels:",
+      "options": ["To the left (away from curb)", "To the right (into the curb)", "Straight ahead", "To the left and set the parking brake"],
+      "answer": 1,
+      "explanation": "When parking downhill with a curb, turn your wheels to the right (into the curb). If the vehicle rolls, the curb will stop it.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 52,
+      "category": "Parking",
+      "question": "When parking uphill with a curb, you should turn your wheels:",
+      "options": ["To the right (into the curb)", "To the left (away from the curb)", "Straight ahead", "To the right and set the parking brake"],
+      "answer": 1,
+      "explanation": "When parking uphill with a curb, turn your wheels to the left (away from the curb). If the vehicle rolls backward, the tire will catch against the curb.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 53,
+      "category": "Parking",
+      "question": "When parking uphill WITHOUT a curb, you should turn your wheels:",
+      "options": ["To the left", "To the right (away from the road)", "Straight ahead", "To the left and set the parking brake"],
+      "answer": 1,
+      "explanation": "When parking uphill or downhill without a curb, always turn your wheels to the right (away from the road) so the vehicle rolls away from traffic if it moves.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 54,
+      "category": "Parking",
+      "question": "Which of the following is an area where parking is ALWAYS prohibited?",
+      "options": ["Near a church", "On a crosswalk", "Near a school", "On a flat road"],
+      "answer": 1,
+      "explanation": "Parking on a crosswalk is always prohibited. You also cannot park in front of driveways, on sidewalks, or in intersections.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 55,
+      "category": "Emergency Vehicles",
+      "question": "When an emergency vehicle approaches with sirens and flashing lights, you should:",
+      "options": ["Speed up to get out of the way", "Pull over to the right edge of the road", "Stop in your lane", "Continue driving normally"],
+      "answer": 1,
+      "explanation": "Pull over to the right edge of the road, or as near to the right as possible, when you see or hear an emergency vehicle approaching from any direction.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 56,
+      "category": "Emergency Vehicles",
+      "question": "If you are in an intersection when an emergency vehicle approaches, you should:",
+      "options": ["Stop immediately in the intersection", "Back up out of the intersection", "Drive through the intersection, then pull over", "Ignore the emergency vehicle"],
+      "answer": 2,
+      "explanation": "If you are in an intersection, drive through the intersection before pulling over to the right. Do not stop in the intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 57,
+      "category": "Emergency Vehicles",
+      "question": "How far behind an emergency vehicle using lights and sirens should you stay?",
+      "options": ["100 feet", "300 feet", "500 feet", "1000 feet"],
+      "answer": 2,
+      "explanation": "Stay at least 500 feet behind any emergency vehicle using lights and sirens.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 58,
+      "category": "Railroad Crossings",
+      "question": "How far from the nearest rail should you stop at a railroad crossing?",
+      "options": ["At least 5 feet, but no more than 10 feet", "At least 15 feet, but not more than 50 feet", "At least 50 feet, but not more than 100 feet", "At least 100 feet"],
+      "answer": 1,
+      "explanation": "Stop within 50 feet, but not less than 15 feet, from the nearest rail at a railroad crossing.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 59,
+      "category": "Railroad Crossings",
+      "question": "When approaching a railroad crossing, you should never:",
+      "options": ["Slow down", "Stop your vehicle on the tracks", "Look both ways", "Listen for trains"],
+      "answer": 1,
+      "explanation": "Never stop your vehicle on railroad tracks. Trains cannot stop quickly. Always check for trains before crossing.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 60,
+      "category": "Railroad Crossings",
+      "question": "At a railroad crossing with active warning signals (flashing lights, gates), you must:",
+      "options": ["Proceed if no train is visible", "Stop and wait until the signals stop and it is safe", "Go around the gate", "Slow down and proceed with caution"],
+      "answer": 1,
+      "explanation": "When crossing gates are lowered or signals are flashing, stop and remain stopped. Do not proceed until the gates rise and the signals stop.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 61,
+      "category": "Railroad Crossings",
+      "question": "The railroad crossbuck sign (X-shaped white sign) means:",
+      "options": ["Stop completely", "Yield/slow down and check for trains", "Speed limit ahead", "No passing zone"],
+      "answer": 1,
+      "explanation": "A railroad crossbuck is treated like a yield sign. Slow down, check for trains, and proceed only when it is safe.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 62,
+      "category": "Impaired Driving",
+      "question": "What is the legal Blood Alcohol Concentration (BAC) limit for drivers 21 and older in Iowa?",
+      "options": ["0.05%", "0.08%", "0.10%", "0.02%"],
+      "answer": 1,
+      "explanation": "The legal BAC limit for drivers 21 and older in Iowa is 0.08%. Driving with a BAC at or above this limit is illegal.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 63,
+      "category": "Impaired Driving",
+      "question": "What is the BAC limit for drivers under 21 in Iowa?",
+      "options": ["0.08%", "0.05%", "0.02%", "0.00%"],
+      "answer": 2,
+      "explanation": "Iowa has a zero-tolerance law for drivers under 21. The BAC limit is 0.02%, meaning any measurable amount of alcohol can result in license revocation.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 64,
+      "category": "Impaired Driving",
+      "question": "Iowa uses which term for drunk driving offenses?",
+      "options": ["DUI", "DWI", "OWI (Operating While Intoxicated)", "OUI"],
+      "answer": 2,
+      "explanation": "Iowa uses the term OWI (Operating While Intoxicated) for impaired driving offenses under Iowa Code Chapter 321J.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 65,
+      "category": "Impaired Driving",
+      "question": "What is the minimum license revocation period for a first OWI offense in Iowa?",
+      "options": ["30 days", "90 days", "180 days", "1 year"],
+      "answer": 2,
+      "explanation": "A first OWI offense in Iowa results in a minimum 180-day license revocation.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 66,
+      "category": "Impaired Driving",
+      "question": "If you refuse a breathalyzer test in Iowa, what happens?",
+      "options": ["Nothing, refusal is your right with no consequences", "Automatic 1-year license revocation and minimum $1,250 fine", "Only a warning", "A fine of $500"],
+      "answer": 1,
+      "explanation": "Refusing a breathalyzer test in Iowa results in automatic 1-year license revocation and a minimum $1,250 fine. Iowa has an implied consent law.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 67,
+      "category": "Impaired Driving",
+      "question": "How long is Iowa's lookback period for prior OWI offenses?",
+      "options": ["5 years", "7 years", "10 years", "12 years"],
+      "answer": 3,
+      "explanation": "Iowa uses a 12-year lookback period for determining repeat OWI offense penalties. A third OWI within 12 years is a Class D felony.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 68,
+      "category": "Impaired Driving",
+      "question": "What is the BAC limit for commercial drivers (CDL) in Iowa?",
+      "options": ["0.08%", "0.04%", "0.02%", "0.10%"],
+      "answer": 1,
+      "explanation": "Commercial drivers must adhere to the federal BAC limit of 0.04% while operating a commercial vehicle.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 69,
+      "category": "Vehicle Equipment",
+      "question": "When must you use your headlights?",
+      "options": ["Only at night", "From sunset to sunrise and when visibility is 500 feet or less", "Only in rain", "Only on highways"],
+      "answer": 1,
+      "explanation": "You must use headlights from sunset to sunrise and whenever visibility is 500 feet or less due to weather conditions.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 70,
+      "category": "Vehicle Equipment",
+      "question": "You must be able to see at least how far behind in your rearview mirror?",
+      "options": ["100 feet", "200 feet", "500 feet", "1000 feet"],
+      "answer": 1,
+      "explanation": "You must be able to see at least 200 feet behind in your rearview mirror for safe driving.",
+      "source": "Iowa Driver's Manual, Chapter 3"
+    },
+    {
+      "id": 71,
+      "category": "Vehicle Equipment",
+      "question": "Seat belts are required for:",
+      "options": ["Only the driver", "Only front seat passengers", "All occupants of the vehicle", "Only children under 12"],
+      "answer": 2,
+      "explanation": "Seat belts are required for all occupants of the vehicle. Buckle up no matter where you are sitting.",
+      "source": "Iowa Driver's Manual, Chapter 3"
+    },
+    {
+      "id": 72,
+      "category": "Sharing the Road",
+      "question": "When passing a bicyclist, you should:",
+      "options": ["Pass closely to avoid oncoming traffic", "Give the bicyclist the full lane by completely changing lanes", "Honk your horn to alert them", "Pass at any speed"],
+      "answer": 1,
+      "explanation": "When passing bicyclists, completely change lanes and give them the entire lane. Do not squeeze past them in the same lane.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 73,
+      "category": "Sharing the Road",
+      "question": "What is the number one cause of traffic-related fatalities in Iowa?",
+      "options": ["Speeding", "Failure to yield the right-of-way", "Distracted driving", "Impaired driving"],
+      "answer": 1,
+      "explanation": "Failure to yield the right-of-way is the #1 cause of traffic-related fatalities in Iowa. Always be alert and yield when required.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 74,
+      "category": "Sharing the Road",
+      "question": "When approaching a roundabout, you should:",
+      "options": ["Stop and wait for all traffic to clear", "Yield to traffic already in the roundabout", "Speed through to merge quickly", " honk before entering"],
+      "answer": 1,
+      "explanation": "When approaching a roundabout, slow down and yield to traffic already in the roundabout. Enter when there is a safe gap.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 75,
+      "category": "Pedestrians",
+      "question": "Drivers crossing a sidewalk to enter or exit a driveway must:",
+      "options": ["Sound their horn", "Yield to pedestrians", "Proceed at slow speed", "Stop completely regardless"],
+      "answer": 1,
+      "explanation": "Drivers crossing a sidewalk, entering or exiting a driveway, alley, or parking lot must yield to pedestrians. It is illegal to drive on a sidewalk except to cross it.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 76,
+      "category": "Pedestrians",
+      "question": "In Iowa, 'pedestrian' includes:",
+      "options": ["Only people walking on foot", "People walking and those using pedestrian conveyances such as wheelchairs, strollers, skateboards, and scooters", "Only people in crosswalks", "Only children"],
+      "answer": 1,
+      "explanation": "In Iowa, 'pedestrian' refers to pedestrians AND pedestrian conveyances, including wheelchairs, strollers, skateboards, scooters, and other human-powered devices.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 77,
+      "category": "Pedestrians",
+      "question": "A person using a white cane or a cane that is white with a red tip is likely:",
+      "options": ["Deaf", "Visually impaired", "Elderly", "A construction worker"],
+      "answer": 1,
+      "explanation": "A person using a white cane or a cane that is white with a red tip is likely visually impaired. Use extra caution when approaching such a person.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 78,
+      "category": "Bicycles",
+      "question": "When bicyclists are on the road, motorists should:",
+      "options": ["Share the road with caution and be prepared to yield", "Always pass them quickly", "Ignore them", "Honk to alert them of your presence"],
+      "answer": 0,
+      "explanation": "Bicyclists and motorists must share the rights and responsibilities of using the road. Motorists should use defensive driving skills and be prepared to yield to bicyclists.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 79,
+      "category": "School Buses",
+      "question": "On a two-lane road, when a school bus has flashing red lights and the stop arm is extended, you must:",
+      "options": ["Pass slowly on the left", "Stop regardless of your direction of travel", "Stop only if children are visible", "Proceed with caution"],
+      "answer": 1,
+      "explanation": "On a two-lane or undivided road, ALL traffic in BOTH directions must stop when a school bus has flashing red lights and the stop arm is extended.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 80,
+      "category": "School Buses",
+      "question": "On a road with four or more lanes, when a school bus has flashing red lights, which vehicles must stop?",
+      "options": ["All traffic in both directions", "Only vehicles approaching from the rear", "Only vehicles in the same lane", "No vehicles need to stop"],
+      "answer": 1,
+      "explanation": "On a road with four or more lanes, only vehicles approaching from the rear must stop. Vehicles meeting the bus from the opposite direction do NOT need to stop.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 81,
+      "category": "School Buses",
+      "question": "How far from a school bus should you stop?",
+      "options": ["At least 10 feet", "At least 15 feet", "At least 25 feet", "At least 50 feet"],
+      "answer": 1,
+      "explanation": "You must stop at least 15 feet from the rear of a school bus when its flashing red lights are on and the stop arm is extended.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 82,
+      "category": "Defensive Driving",
+      "question": "What is the proper grip for the steering wheel?",
+      "options": ["One hand at the top", "Both hands at 9 and 3 o'clock or 10 and 2 o'clock", "One hand at the bottom", "Hands anywhere comfortable"],
+      "answer": 1,
+      "explanation": "Use both hands on the steering wheel at the 9 and 3 o'clock or 10 and 2 o'clock positions. This provides the best control and reduces injury risk from airbags.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 83,
+      "category": "Defensive Driving",
+      "question": "When driving at night, you should:",
+      "options": ["Use high beams at all times", "Never drive at night", "Never drive faster than you can stop within the distance your headlights illuminate", "Only use parking lights"],
+      "answer": 2,
+      "explanation": "At night, never drive faster than you can stop within the distance your headlights illuminate. This is called 'over-driving your headlights' and is dangerous.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 84,
+      "category": "Defensive Driving",
+      "question": "How long does it take to send or read a text message while driving?",
+      "options": ["About 1 second", "About 3 seconds", "About 5 seconds", "About 10 seconds"],
+      "answer": 2,
+      "explanation": "Sending or reading a text message takes your eyes off the road for about 5 seconds. At 55 mph, that is like driving the length of a football field blindfolded.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 85,
+      "category": "Defensive Driving",
+      "question": "Iowa's distracted driving law prohibits:",
+      "options": ["All cell phone use while driving", "Using hands-free devices", "Writing, sending, or viewing electronic messages while driving", "Listening to the radio"],
+      "answer": 2,
+      "explanation": "Iowa's distracted driving law prohibits the use of mobile phones and other hand-held electronic communication devices to write, send, or view an electronic message while driving. The vehicle must be completely stopped off the traveled portion of the roadway.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 86,
+      "category": "Defensive Driving",
+      "question": "Drivers under 18 with an instruction permit or intermediate license are prohibited from:",
+      "options": ["Driving during the day", "Using any cell phone while driving", "Driving on highways", "Having passengers"],
+      "answer": 1,
+      "explanation": "Drivers under 18 with an instruction permit, intermediate license, or minor school license are prohibited from using cell phones, smartphones, tablets, or other electronic communication devices while driving.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 87,
+      "category": "Defensive Driving",
+      "question": "What should you do if another driver is showing signs of aggressive driving?",
+      "options": ["Challenge them", "Slow down or pull over to avoid them", "Honk your horn", "Speed up to get away"],
+      "answer": 1,
+      "explanation": "If another driver is showing signs of aggressive driving, slow down or pull over to avoid them. Do not engage or retaliate.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 88,
+      "category": "Defensive Driving",
+      "question": "When following a large truck, you should:",
+      "options": ["Follow closely to draft behind it", "Increase your following distance", "Pass immediately", "Flash your lights"],
+      "answer": 1,
+      "explanation": "Increase your following distance when following large trucks. They have larger blind spots and require more distance to stop.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 89,
+      "category": "Defensive Driving",
+      "question": "When driving in fog, you should:",
+      "options": ["Use high beam headlights", "Use low beam headlights and reduce speed", "Turn off all lights", "Drive at normal speed"],
+      "answer": 1,
+      "explanation": "In fog, use low beam headlights (high beams reflect off fog and reduce visibility) and reduce speed. Increase your following distance.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 90,
+      "category": "Defensive Driving",
+      "question": "What should you do if your brakes fail?",
+      "options": ["Turn off the engine", "Pump the brakes rapidly, use the parking brake, and steer to a safe area", "Jump out of the vehicle", "Close your eyes"],
+      "answer": 1,
+      "explanation": "If your brakes fail, pump the brakes rapidly to build up pressure. Use the parking brake gradually. Downshift if possible. Steer to a safe area and look for something to slow you down.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 91,
+      "category": "Defensive Driving",
+      "question": "What should you do if you hydroplane?",
+      "options": ["Brake hard immediately", "Ease off the gas and steer straight until you regain traction", "Turn the wheel sharply", "Accelerate to regain control"],
+      "answer": 1,
+      "explanation": "If you hydroplane, ease off the gas pedal gently. Do not brake suddenly. Keep the steering wheel straight until the tires regain traction.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 92,
+      "category": "Defensive Driving",
+      "question": "If your tire blows out while driving, you should:",
+      "options": ["Brake immediately", "Grip the steering wheel firmly, ease off the gas, and steer straight", "Turn off the engine", "Jump out"],
+      "answer": 1,
+      "explanation": "If a tire blows out, grip the steering wheel firmly, ease off the gas, and steer straight. Do not brake suddenly. Let the vehicle slow gradually.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 93,
+      "category": "Iowa-Specific Rules",
+      "question": "In Iowa, mopeds must fly:",
+      "options": ["A red flag", "A triangular Day-Glo orange safety flag at least 5 feet above the ground", "No flag is required", "A white flag"],
+      "answer": 1,
+      "explanation": "Iowa requires mopeds to fly a triangular Day-Glo orange safety flag mounted at least 5 feet above the ground. Mopeds cannot carry passengers.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 94,
+      "category": "Iowa-Specific Rules",
+      "question": "In Iowa, driver's licenses are issued through:",
+      "options": ["The state DOT headquarters only", "County treasurer offices", "Any police station", "Online only"],
+      "answer": 1,
+      "explanation": "Iowa driver's licenses are issued through county treasurer offices rather than a centralized state DOT office.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 95,
+      "category": "Iowa-Specific Rules",
+      "question": "Iowa's minimum age to obtain a learner's permit is:",
+      "options": ["12 years old", "13 years old", "14 years old", "15 years old"],
+      "answer": 2,
+      "explanation": "Iowa issues learner's permits beginning at age 14, one of the youngest in the United States.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 96,
+      "category": "Graduated Driver License",
+      "question": "How long must you hold an Iowa instruction permit before getting an intermediate license?",
+      "options": ["6 months", "9 months", "12 months", "18 months"],
+      "answer": 2,
+      "explanation": "You must hold your instruction permit for a minimum of 12 months, conviction-free, before you can apply for an intermediate license.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 97,
+      "category": "Graduated Driver License",
+      "question": "How many hours of supervised driving practice are required before getting an intermediate license?",
+      "options": ["10 hours", "20 hours", "30 hours", "50 hours"],
+      "answer": 1,
+      "explanation": "You must complete 20 hours of supervised driving practice, including at least 2 hours at night, before getting an intermediate license.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 98,
+      "category": "Graduated Driver License",
+      "question": "At what age can you obtain an intermediate license in Iowa?",
+      "options": ["15 years old", "16 years old", "17 years old", "18 years old"],
+      "answer": 1,
+      "explanation": "You must be at least 16 years old to obtain an intermediate license in Iowa.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 99,
+      "category": "Graduated Driver License",
+      "question": "What is the nighttime curfew for intermediate license holders in Iowa?",
+      "options": ["10 PM to 5 AM", "11 PM to 5 AM", "12:30 AM to 5 AM", "No curfew"],
+      "answer": 2,
+      "explanation": "Intermediate license holders cannot drive without adult supervision between 12:30 AM and 5 AM.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 100,
+      "category": "Graduated Driver License",
+      "question": "During the first six months of an intermediate license, how many non-family minor passengers can you have without adult supervision?",
+      "options": ["No passengers", "1 passenger", "2 passengers", "3 passengers"],
+      "answer": 1,
+      "explanation": "For the first six months, you cannot carry more than 1 non-family minor passenger when driving without adult supervision. A relative means siblings or another minor living in your household.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 101,
+      "category": "Graduated Driver License",
+      "question": "At what age can you obtain a full, unrestricted license in Iowa?",
+      "options": ["16 years old", "17 years old", "18 years old", "21 years old"],
+      "answer": 1,
+      "explanation": "You can obtain a full license at 17 years old after holding an intermediate license for at least 12 months with a clean record.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 102,
+      "category": "Graduated Driver License",
+      "question": "Who can supervise a driver with an instruction permit?",
+      "options": ["Anyone over 18", "A licensed parent, guardian, family member 21+, driver ed instructor, or licensed driver 25+ with written parental permission", "Only parents", "Anyone with a license"],
+      "answer": 1,
+      "explanation": "A supervising adult must be a licensed parent, guardian, immediate family member 21+, driver education instructor, or a licensed driver 25+ with written parental permission.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 103,
+      "category": "Graduated Driver License",
+      "question": "What happens on a second GDL violation (conviction, crash, or restriction violation)?",
+      "options": ["Warning letter only", "30-day license suspension", "60-day license suspension", "License revoked permanently"],
+      "answer": 1,
+      "explanation": "On a second offense, your license will be suspended for 30 days. Every violation also delays your ability to upgrade by 12 months.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 104,
+      "category": "Traffic Signs",
+      "question": "What does a 'DO NOT ENTER' sign look like?",
+      "options": ["Yellow diamond", "Red circle with white horizontal bar", "White square with black text", "Orange triangle"],
+      "answer": 1,
+      "explanation": "A 'DO NOT ENTER' sign is a red circle with a white horizontal bar. It indicates you are going the wrong way and must not enter that road.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 105,
+      "category": "Traffic Signs",
+      "question": "What does a 'WRONG WAY' sign indicate?",
+      "options": ["You are going the correct direction", "You are driving against traffic and must stop immediately", "The road ahead is closed", "Merge left"],
+      "answer": 1,
+      "explanation": "A 'WRONG WAY' sign means you are driving against the flow of traffic. Stop immediately and turn around safely.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 106,
+      "category": "Traffic Signals",
+      "question": "A steady red arrow means:",
+      "options": ["You may turn left on red", "Drivers turning left or right must stop", "The signal is malfunctioning", "Yield and proceed"],
+      "answer": 1,
+      "explanation": "A steady red arrow means drivers turning in the direction of the arrow must stop. You cannot turn on red in the direction of a red arrow.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 107,
+      "category": "Traffic Signals",
+      "question": "What should you do at a green light?",
+      "options": ["Proceed at any speed", "Go, but only when the intersection is clear and yield to vehicles and pedestrians in the intersection", "Speed up to get through quickly", "Stop and check before entering"],
+      "answer": 1,
+      "explanation": "A solid green light means go, but only when the intersection is clear. Yield to vehicles and pedestrians in the intersection. When the light changes, give traffic time to clear.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 108,
+      "category": "Speed Limits",
+      "question": "What is the speed limit in a business district in Iowa?",
+      "options": ["20 mph", "25 mph", "30 mph", "35 mph"],
+      "answer": 1,
+      "explanation": "The default speed limit in a business district in Iowa is 25 mph unless otherwise posted.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 109,
+      "category": "Speed Limits",
+      "question": "What is the speed limit for vehicles pulling another vehicle in Iowa?",
+      "options": ["35 mph", "40 mph", "45 mph", "55 mph"],
+      "answer": 2,
+      "explanation": "The speed limit for any vehicle pulling another vehicle is 45 mph in Iowa.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 110,
+      "category": "Parking",
+      "question": "Which of the following is NOT a place where parking is prohibited?",
+      "options": ["On a crosswalk", "In front of a driveway", "At least 20 feet from a fire station", "In an intersection"],
+      "answer": 2,
+      "explanation": "Parking is prohibited on crosswalks, in front of driveways, and in intersections. The 20-foot rule means you must park at least 20 feet FROM a fire station entrance, not that it's prohibited.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 111,
+      "category": "Emergency Vehicles",
+      "question": "When you see an emergency vehicle approaching from behind while you are on a divided highway, you should:",
+      "options": ["Always pull over", "Pull over to the right unless the emergency vehicle is on the other side of the median", "Stop in the left lane", "Speed up"],
+      "answer": 1,
+      "explanation": "On a divided highway, if the emergency vehicle is on the other side of the median, you do not have to stop. Otherwise, pull over to the right.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 112,
+      "category": "Pedestrians",
+      "question": "You must not pass another vehicle that has stopped at a crosswalk to yield to a pedestrian because:",
+      "options": ["It is illegal and dangerous", "The pedestrian might not see you", "The stopped vehicle might block the pedestrian", "Both A and B"],
+      "answer": 0,
+      "explanation": "Passing a vehicle stopped at a crosswalk is illegal. The pedestrian may be crossing and would not be visible to you or to the other driver.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 113,
+      "category": "Intersections",
+      "question": "At an intersection without stop signs or traffic signals, who must yield?",
+      "options": ["The driver on the right", "The driver on the left", "The larger vehicle", "The faster vehicle"],
+      "answer": 1,
+      "explanation": "At an uncontrolled intersection, the driver on the left must yield to the driver on the right. All drivers should slow down and approach carefully.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 114,
+      "category": "Impaired Driving",
+      "question": "What is the minimum fine for a first OWI offense in Iowa?",
+      "options": ["$500", "$750", "$1,250", "$2,500"],
+      "answer": 2,
+      "explanation": "The minimum fine for a first OWI offense in Iowa is $1,250. This includes a 35% surcharge added on top.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 115,
+      "category": "Impaired Driving",
+      "question": "A BAC of 0.15% or higher triggers:",
+      "options": ["No additional penalties", "Enhanced penalties and ineligibility for deferred judgment", "Reduced penalties", "Automatic license reinstatement"],
+      "answer": 1,
+      "explanation": "A BAC of 0.15% or higher triggers enhanced mandatory minimums, longer license revocation, and makes the defendant ineligible for a deferred judgment.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 116,
+      "category": "Vehicle Equipment",
+      "question": "Headlights must be turned on when visibility drops to:",
+      "options": ["1000 feet or less", "500 feet or less", "200 feet or less", "100 feet or less"],
+      "answer": 1,
+      "explanation": "Headlights are required when visibility drops to 500 feet or less due to weather conditions, and from sunset to sunrise.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 117,
+      "category": "Sharing the Road",
+      "question": "When approaching work zones, you should:",
+      "options": ["Maintain speed to keep traffic flowing", "Slow down, stay alert, and obey posted signs", "Pass quickly to avoid delays", "Ignore construction signs if no workers are visible"],
+      "answer": 1,
+      "explanation": "In work zones, slow down, stay alert, and obey all posted signs and directions. Fines may be higher and workers' lives depend on your attention.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 118,
+      "category": "Sharing the Road",
+      "question": "When driving near motorcycles, you should:",
+      "options": ["Assume they will move out of your way", "Give them the full lane and check blind spots carefully", "Pass them like any other vehicle", "Honk to alert them"],
+      "answer": 1,
+      "explanation": "Motorcycles are harder to see and need the full lane. Check your blind spots carefully and give them the same space you would give any other vehicle.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 119,
+      "category": "Defensive Driving",
+      "question": "To prevent fatigue while driving, you should:",
+      "options": ["Turn up the radio", "Get adequate rest before driving and take breaks on long trips", "Open the window for fresh air only", "Drink coffee to stay awake"],
+      "answer": 1,
+      "explanation": "Get adequate rest before driving. On long trips, take regular breaks every 100 miles or 2 hours. Drowsy driving is as dangerous as impaired driving.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 120,
+      "category": "Defensive Driving",
+      "question": "When driving in rain, you should:",
+      "options": ["Use cruise control to maintain speed", "Reduce speed and increase following distance", "Drive faster to get out of the rain", "Turn off headlights"],
+      "answer": 1,
+      "explanation": "In rain, reduce speed, increase following distance, and use low beam headlights. Avoid using cruise control as it can cause hydroplaning.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 121,
+      "category": "Traffic Signs",
+      "question": "A yellow-green fluorescent sign typically indicates:",
+      "options": ["Construction zone", "School zone, pedestrian, or bicycle crossing", "Hospital area", "Tourist information"],
+      "answer": 1,
+      "explanation": "Fluorescent yellow-green signs are used for school zones, pedestrian crossings, and bicycle crossings to increase visibility.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 122,
+      "category": "Traffic Signs",
+      "question": "What does a sign with a curved arrow pointing to the right indicate?",
+      "options": ["Sharp curve ahead", "Right turn only", "Road curves to the right", "Merge right"],
+      "answer": 2,
+      "explanation": "A yellow diamond sign with a curved arrow indicates a road curve ahead in the direction shown. Slow down before entering the curve.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 123,
+      "category": "Traffic Signs",
+      "question": "What does a sign showing a truck on a steep incline indicate?",
+      "options": ["Truck route ahead", "Steep grade/hill ahead, use low gear", "Trucks prohibited", "Truck stop ahead"],
+      "answer": 1,
+      "explanation": "A sign showing a truck on a steep incline warns of a steep grade ahead. Downshift to a lower gear to maintain control and avoid overheating brakes.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 124,
+      "category": "Traffic Signs",
+      "question": "What does a sign with two arrows pointing in opposite directions indicate?",
+      "options": ["Two-way traffic ahead", "No passing zone", "Road ends", "Divided highway begins"],
+      "answer": 0,
+      "explanation": "A yellow diamond sign with two opposing arrows indicates two-way traffic ahead. Stay in your lane.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 125,
+      "category": "Traffic Signs",
+      "question": "A sign with a red circle with a slash through a symbol means:",
+      "options": ["The action is allowed", "The action is prohibited", "The action is recommended", "The action is optional"],
+      "answer": 1,
+      "explanation": "A red circle with a slash through a symbol is a prohibition sign. The action shown is not allowed.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 126,
+      "category": "Traffic Signals",
+      "question": "If you approach an intersection and the traffic signal turns yellow while you are too close to stop safely, you should:",
+      "options": ["Brake hard immediately", "Proceed through the intersection with caution", "Swerve into another lane", "Reverse your vehicle"],
+      "answer": 1,
+      "explanation": "If you are already in the intersection or too close to stop safely when the light turns yellow, proceed through the intersection with caution.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 127,
+      "category": "Traffic Signals",
+      "question": "What does a traffic signal displaying a steady yellow left-turn arrow mean?",
+      "options": ["Turn left immediately", "The left turn signal is about to turn red; do not start the turn if you can stop safely", "Yield to oncoming traffic", "Pedestrians are crossing"],
+      "answer": 1,
+      "explanation": "A steady yellow left-turn arrow means the signal is about to turn red. Do not enter the intersection if you can stop safely. Complete the turn if you are already in the intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 128,
+      "category": "Speed Limits",
+      "question": "What is the speed limit for trucks on secondary roads in Iowa at any time of day?",
+      "options": ["45 mph", "50 mph", "55 mph", "60 mph"],
+      "answer": 1,
+      "explanation": "The speed limit for trucks on secondary roads is 50 mph at any time of day in Iowa.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 129,
+      "category": "Right of Way",
+      "question": "You are approaching a yield sign. There is a vehicle in the intersection. You must:",
+      "options": ["Proceed without stopping", "Slow down and stop if needed to yield to the vehicle in the intersection", "Honk to alert the other driver", "Speed up to enter before them"],
+      "answer": 1,
+      "explanation": "At a yield sign, slow down and stop if needed to yield to any vehicle that has entered the intersection or is approaching closely.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 130,
+      "category": "Right of Way",
+      "question": "At a T-intersection without signs or signals, which driver must yield?",
+      "options": ["The driver on the through road", "The driver on the road that ends", "Both drivers must yield", "Neither driver"],
+      "answer": 1,
+      "explanation": "The driver on the road that ends must yield to traffic on the through road.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 131,
+      "category": "Turning",
+      "question": "When making a U-turn, you should:",
+      "options": ["Do it anywhere it is safe", "Make sure it is legal, safe, and you have enough room", "Only do it at intersections", "Always signal to the right"],
+      "answer": 1,
+      "explanation": "A U-turn is only legal where it is permitted by signs or signals. Ensure it is safe, legal, and you have enough room to complete the turn without backing up.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 132,
+      "category": "Intersections",
+      "question": "When entering a roundabout, you should yield to:",
+      "options": ["Vehicles approaching from the left", "Vehicles already in the roundabout", "Pedestrians only", "Large trucks only"],
+      "answer": 1,
+      "explanation": "When entering a roundabout, yield to vehicles already in the roundabout. Enter when there is a safe gap in traffic.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 133,
+      "category": "Intersections",
+      "question": "If you miss your exit on a roundabout, you should:",
+      "options": ["Stop and back up", "Continue around the roundabout and exit on the next pass", "Make a U-turn", " honk your horn"],
+      "answer": 1,
+      "explanation": "If you miss your exit, continue around the roundabout and exit on the next pass. Never stop or back up in a roundabout.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 134,
+      "category": "Passing",
+      "question": "Passing is prohibited within 100 feet of:",
+      "options": ["A gas station", "A railroad crossing, bridge, or intersection", "A church", "A residential area"],
+      "answer": 1,
+      "explanation": "You may not pass within 100 feet of a railroad crossing, bridge, or intersection where your view is limited.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 135,
+      "category": "Following Distance",
+      "question": "At 60 mph, your total stopping distance is approximately:",
+      "options": ["150 feet", "250 feet", "359 feet", "500 feet"],
+      "answer": 2,
+      "explanation": "At 60 mph, total stopping distance is approximately 359 feet (132 feet reaction distance + 227 feet braking distance).",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 136,
+      "category": "Parking",
+      "question": "When parking on a hill without a curb, you should turn your wheels to the right so the vehicle will:",
+      "options": ["Roll into the road", "Roll away from the road", "Stay in place", "Roll toward oncoming traffic"],
+      "answer": 1,
+      "explanation": "When parking on a hill without a curb (uphill or downhill), always turn your wheels to the right so the vehicle rolls away from the road if it moves.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 137,
+      "category": "Emergency Vehicles",
+      "question": "What colors of flashing lights can emergency vehicles use?",
+      "options": ["Only red", "Red or blue", "Only blue", "Any color"],
+      "answer": 1,
+      "explanation": "Emergency vehicles such as police cars, fire trucks, and ambulances can use red or blue flashing lights (and sirens/air horns) to signal you to yield.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 138,
+      "category": "Impaired Driving",
+      "question": "What is the BAC limit for a commercial driver operating a commercial vehicle in Iowa?",
+      "options": ["0.08%", "0.04%", "0.02%", "0.10%"],
+      "answer": 1,
+      "explanation": "Commercial drivers must stay below 0.04% BAC while operating a commercial vehicle, per federal regulations adopted by Iowa.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 139,
+      "category": "Graduated Driver License",
+      "question": "Intermediate license holders are prohibited from using while driving:",
+      "options": ["The radio", "Cell phones, smartphones, tablets, or other electronic communication devices", "GPS navigation", "All electronic devices including built-in equipment"],
+      "answer": 1,
+      "explanation": "Intermediate license holders cannot use cell phones, smartphones, tablets, or other electronic communication or entertainment devices while driving. This does not apply to equipment permanently installed in the vehicle.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 140,
+      "category": "Graduated Driver License",
+      "question": "If you receive a moving traffic conviction as an intermediate license holder, what happens?",
+      "options": ["Nothing", "Your 12-month clean driving period restarts", "You lose your license permanently", "You receive a warning letter only"],
+      "answer": 1,
+      "explanation": "Every conviction, crash, or restriction violation delays your ability to upgrade by 12 months and may result in suspension. The 12-month clean record period restarts.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 141,
+      "category": "Traffic Signs",
+      "question": "A sign with a black symbol of a deer on a yellow diamond warns of:",
+      "options": ["Hunting area ahead", "Wild animals may cross the road", "Deer farm ahead", "Petting zoo ahead"],
+      "answer": 1,
+      "explanation": "A yellow diamond sign with a deer symbol warns that wild animals may cross the road. Be alert and reduce speed, especially at dawn and dusk.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 142,
+      "category": "Traffic Signs",
+      "question": "What does a sign showing a winding road with an arrow indicate?",
+      "options": ["Straight road ahead", "Series of curves ahead, reduce speed", "Highway exit", "Merge area"],
+      "answer": 1,
+      "explanation": "A yellow diamond sign showing a winding road indicates a series of curves ahead. Reduce speed and drive carefully through the curves.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 143,
+      "category": "Traffic Signs",
+      "question": "A sign with a black 'X' and 'RR' on a round yellow background indicates:",
+      "options": ["End of road", "Railroad crossing ahead", "School zone ahead", "Construction zone"],
+      "answer": 1,
+      "explanation": "The round yellow sign with 'X' and 'RR' is an advance warning for a railroad crossing. Slow down and be prepared to stop.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 144,
+      "category": "Traffic Signals",
+      "question": "When a pedestrian signal shows 'Don't Walk' or a flashing hand, you should:",
+      "options": ["Proceed if the intersection is clear", "Stop and wait for pedestrians to finish crossing", "Proceed with caution", "Speed up to clear the intersection"],
+      "answer": 1,
+      "explanation": "If pedestrians are already in the crosswalk when the 'Don't Walk' signal appears, you must wait for them to finish crossing before proceeding.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 145,
+      "category": "Impaired Driving",
+      "question": "The minimum jail time for a first OWI offense in Iowa is:",
+      "options": ["No jail time", "24 hours", "48 hours", "7 days"],
+      "answer": 2,
+      "explanation": "The minimum jail time for a first OWI offense is 48 hours. If BAC is 0.15% or higher, the mandatory minimum increases to 7 days.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 146,
+      "category": "Defensive Driving",
+      "question": "Scanning the road ahead means:",
+      "options": ["Looking at the car directly in front of you", "Looking 20 to 30 seconds ahead of you and keeping your eyes moving", "Staring at one spot on the road", "Checking mirrors only"],
+      "answer": 1,
+      "explanation": "Scan conditions 20 to 30 seconds ahead of you. Keep your eyes moving and check mirrors frequently to maintain awareness of your surroundings.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 147,
+      "category": "Defensive Driving",
+      "question": "The 'Move Over or Slow Down' law requires you to:",
+      "options": ["Always move to the left lane", "Change lanes or slow down when approaching stopped emergency or maintenance vehicles", "Speed up when passing emergency vehicles", "Ignore stopped vehicles on the shoulder"],
+      "answer": 1,
+      "explanation": "Iowa's Move Over or Slow Down law requires you to change lanes or slow down when approaching stopped emergency vehicles, road maintenance vehicles, or other vehicles with flashing lights on the roadside.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 148,
+      "category": "Sharing the Road",
+      "question": "When driving near large trucks, you should avoid:",
+      "options": ["Staying in their blind spots", "Passing them quickly", "Following closely behind", "All of the above"],
+      "answer": 3,
+      "explanation": "Avoid all of these: large trucks have large blind spots (no-zones), they need more room to stop, and passing takes longer. Give them extra space.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 149,
+      "category": "Railroad Crossings",
+      "question": "School buses, vehicles carrying passengers for hire, and vehicles carrying hazardous materials must:",
+      "options": ["Only slow down at railroad crossings", "Stop at every railroad crossing", "Only stop if a train is visible", "Sound their horn and proceed"],
+      "answer": 1,
+      "explanation": "School buses, vehicles carrying passengers for hire, and vehicles carrying hazardous materials are required to stop at every railroad crossing.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 150,
+      "category": "Traffic Signs",
+      "question": "A rectangular orange sign indicates:",
+      "options": ["Recreation area", "Construction or work zone information", "Service area", "Highway direction"],
+      "answer": 1,
+      "explanation": "Rectangular orange signs provide information about construction or work zones, such as lane closures, detours, or delays ahead.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 151,
+      "category": "Traffic Signs",
+      "question": "A green rectangular sign showing an exit number and distance to a destination is:",
+      "options": ["A warning sign", "A guide/directional sign", "A regulatory sign", "A service sign"],
+      "answer": 1,
+      "explanation": "Green rectangular signs provide guide and directional information, including exit numbers and distances to upcoming destinations.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 152,
+      "category": "Traffic Signs",
+      "question": "What shape is a school zone sign?",
+      "options": ["Diamond", "Pentagon (5-sided)", "Octagon", "Rectangle"],
+      "answer": 1,
+      "explanation": "School zone and school crossing signs are pentagon-shaped (5-sided) and typically yellow-green in color.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 153,
+      "category": "Traffic Signs",
+      "question": "What does a sign with a red circle and a black left-turn arrow with a slash mean?",
+      "options": ["Left turn on red allowed", "No left turn", "Left turn only", "U-turn allowed"],
+      "answer": 1,
+      "explanation": "A red circle with a slash through a left-turn arrow means no left turn is permitted at this location.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 154,
+      "category": "Traffic Signals",
+      "question": "When a traffic light shows both a green light and a green arrow, drivers with the green arrow may:",
+      "options": ["Turn in the direction of the arrow while oncoming traffic must stop", "Proceed in any direction", "Only go straight", "Must yield to all traffic"],
+      "answer": 0,
+      "explanation": "A steady green arrow means drivers can proceed in the direction of the arrow. Oncoming traffic must stop. You must still yield to other vehicles and pedestrians already in the intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 155,
+      "category": "Speed Limits",
+      "question": "What is the speed limit on urban interstate highways in Iowa?",
+      "options": ["55 mph", "60 mph", "65 mph", "70 mph"],
+      "answer": 0,
+      "explanation": "The speed limit on urban interstate highways in Iowa is 55 mph.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 156,
+      "category": "Right of Way",
+      "question": "When entering a highway from an on-ramp, you should:",
+      "options": ["Stop at the end of the ramp", "Match the speed of highway traffic and merge when safe", "Enter at any speed", " honk before merging"],
+      "answer": 1,
+      "explanation": "When entering a highway from an on-ramp, use the acceleration lane to match the speed of highway traffic and merge when there is a safe gap.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 157,
+      "category": "Intersections",
+      "question": "When you approach an intersection with a stop sign and another vehicle arrives at the same time, who goes first?",
+      "options": ["The vehicle on the left", "The vehicle on the right", "The vehicle going straight", "The larger vehicle"],
+      "answer": 1,
+      "explanation": "At an all-way stop, if two vehicles arrive at the same time, the vehicle on the right goes first.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 158,
+      "category": "Turning",
+      "question": "When turning left at a green light (not a green arrow), you must:",
+      "options": ["Turn immediately", "Yield to oncoming traffic and pedestrians before turning", "Only yield to pedestrians", "Proceed at any speed"],
+      "answer": 1,
+      "explanation": "A green light (not a green arrow) allows you to turn left, but you must yield to oncoming traffic and pedestrians before completing the turn.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 159,
+      "category": "Passing",
+      "question": "When may you pass on a two-lane road with a solid yellow line on your side?",
+      "options": ["Whenever you want", "Never - the solid yellow line means no passing", "Only during daylight", "Only if traffic is light"],
+      "answer": 1,
+      "explanation": "A solid yellow line on your side means you may not pass. A broken yellow line on your side allows passing when safe.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 160,
+      "category": "Following Distance",
+      "question": "Why is following distance especially important at higher speeds?",
+      "options": ["It isn't important at higher speeds", "Your stopping distance increases with speed", "Other drivers will move out of the way", "You can see farther ahead"],
+      "answer": 1,
+      "explanation": "Stopping distance increases significantly with speed. At higher speeds, you need more time and distance to stop safely.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 161,
+      "category": "Parking",
+      "question": "You may park on a bridge outside city limits:",
+      "options": ["Yes, if it is wide enough", "No, parking is prohibited on bridges outside city limits", "Only during daytime", "Only if you have hazard lights on"],
+      "answer": 1,
+      "explanation": "Parking on any bridge outside city limits and in highway tunnels is prohibited in Iowa.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 162,
+      "category": "Parking",
+      "question": "Double parking (parking on the roadway side of a stopped car) is:",
+      "options": ["Allowed if you are just picking someone up", "Always prohibited", "Allowed during rush hour", "Only prohibited in business districts"],
+      "answer": 1,
+      "explanation": "Double parking is always prohibited. You cannot park on the roadway side of any vehicle stopped or parked at the edge or curb of a street.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 163,
+      "category": "Emergency Vehicles",
+      "question": "An ambulance approaching with sirens and lights on requires you to:",
+      "options": ["Continue driving normally", "Pull to the right edge of the road and stop", "Speed up", "Move to the left lane"],
+      "answer": 1,
+      "explanation": "Pull to the right edge of the road, or as near to the right as possible, when an emergency vehicle approaches from any direction.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 164,
+      "category": "Impaired Driving",
+      "question": "Implied consent law in Iowa means:",
+      "options": ["You can refuse a breath test with no consequences", "By driving in Iowa, you consent to chemical testing if arrested for OWI", "You must always take a breath test", "Only commercial drivers must take tests"],
+      "answer": 1,
+      "explanation": "Iowa's implied consent law means that by driving in the state, you have given consent to chemical testing (breath, blood, or urine) if lawfully arrested for OWI. Refusal results in automatic license revocation.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 165,
+      "category": "Impaired Driving",
+      "question": "If you are convicted of a third OWI within 12 years in Iowa, it is classified as:",
+      "options": ["A simple misdemeanor", "A serious misdemeanor", "A Class D felony", "A Class B felony"],
+      "answer": 2,
+      "explanation": "A third OWI within Iowa's 12-year lookback period is a Class D felony, carrying up to 5 years in prison and a 6-year license revocation.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 166,
+      "category": "Vehicle Equipment",
+      "question": "Your vehicle's tires should have adequate tread because:",
+      "options": ["They look better", "Proper tread prevents hydroplaning and provides safe traction", "It saves gas", "It is only required during inspections"],
+      "answer": 1,
+      "explanation": "Adequate tire tread is essential for proper traction, especially in wet conditions. Worn tires can hydroplane and lose control.",
+      "source": "Iowa Driver's Manual, Chapter 3"
+    },
+    {
+      "id": 167,
+      "category": "Defensive Driving",
+      "question": "What is the best way to handle a skid?",
+      "options": ["Brake hard", "Steer in the direction you want to go and ease off the gas", "Turn the wheel sharply", "Accelerate"],
+      "answer": 1,
+      "explanation": "In a skid, ease off the gas and steer gently in the direction you want the front of the car to go. Do not brake suddenly or overcorrect.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 168,
+      "category": "Defensive Driving",
+      "question": "When driving through a curve, you should:",
+      "options": ["Brake while in the curve", "Slow down before entering the curve", "Accelerate through the curve", "Keep constant speed throughout"],
+      "answer": 1,
+      "explanation": "Slow down before entering a curve. Braking in a curve can cause a skid. Maintain a steady speed through the curve and accelerate gently as you exit.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 169,
+      "category": "Sharing the Road",
+      "question": "When a school bus has its stop arm extended, you must stop at least how far from the bus?",
+      "options": ["5 feet", "10 feet", "15 feet", "25 feet"],
+      "answer": 2,
+      "explanation": "You must stop at least 15 feet from a school bus when its stop arm is extended and flashing red lights are on.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 170,
+      "category": "Traffic Signs",
+      "question": "A sign showing a bicycle symbol on a yellow diamond warns of:",
+      "options": ["Bicycle lane ends", "Bicycle crossing ahead", "Bicycle rental ahead", "Bicycle parking ahead"],
+      "answer": 1,
+      "explanation": "A yellow diamond sign with a bicycle symbol warns of a bicycle crossing ahead. Be prepared to share the road with cyclists.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 171,
+      "category": "Traffic Signs",
+      "question": "What does a blue square sign with a white 'H' indicate?",
+      "options": ["Hotel ahead", "Hospital ahead", "Highway entrance", "Helipad ahead"],
+      "answer": 1,
+      "explanation": "A blue square sign with a white 'H' indicates a hospital ahead. Blue signs typically provide information about motorist services.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 172,
+      "category": "Traffic Signs",
+      "question": "A white rectangular sign with black text showing 'SPEED LIMIT 55' is an example of:",
+      "options": ["Warning sign", "Guide sign", "Regulatory sign", "Service sign"],
+      "answer": 2,
+      "explanation": "Speed limit signs are regulatory signs. They are white rectangular signs with black lettering indicating rules you must follow.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 173,
+      "category": "Traffic Signals",
+      "question": "When a traffic signal is completely dark or malfunctioning, you must:",
+      "options": ["Treat it as a four-way stop", "Ignore it", "Proceed at full speed", "Wait until it is repaired"],
+      "answer": 0,
+      "explanation": "A completely dark or malfunctioning traffic signal should be treated as a four-way stop. All drivers must stop and proceed when it is safe.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 174,
+      "category": "Speed Limits",
+      "question": "In Iowa, the basic speed law states you must:",
+      "options": ["Always drive the posted speed limit", "Drive at a speed that is reasonable and proper for conditions, even if below the posted limit", "Drive with the flow of traffic regardless of speed", "Never exceed 55 mph"],
+      "answer": 1,
+      "explanation": "The basic speed law requires you to drive at a speed that is reasonable and proper for existing conditions, even if that means going below the posted limit.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 175,
+      "category": "Right of Way",
+      "question": "Emergency vehicles always have the right-of-way when using lights and sirens. True or false?",
+      "options": ["True", "False", "Only during rush hour", "Only on highways"],
+      "answer": 0,
+      "explanation": "Emergency vehicles using sirens, air horns, and/or red or blue flashing lights always have the right-of-way. You must yield by pulling over to the right.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 176,
+      "category": "Intersections",
+      "question": "At a roundabout, you should:",
+      "options": ["Stop and wait for all traffic to clear before entering", "Yield to vehicles already in the roundabout and enter when safe", "Honk before entering", "Enter at full speed"],
+      "answer": 1,
+      "explanation": "At a roundabout, yield to vehicles already in the roundabout. Enter when there is a safe gap in traffic. Do not stop unless there is no safe gap.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 177,
+      "category": "Turning",
+      "question": "When making a right turn on red, you must:",
+      "options": ["Turn without stopping", "Come to a complete stop first, then yield before turning", "Only yield to pedestrians", "Speed through the turn"],
+      "answer": 1,
+      "explanation": "Right turns on red are permitted unless prohibited by a sign. Come to a complete stop first, yield to pedestrians and other traffic, then turn when safe.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 178,
+      "category": "Passing",
+      "question": "When being passed by another vehicle, you should:",
+      "options": ["Speed up", "Maintain your speed or slow down slightly", "Brake suddenly", "Move into the left lane"],
+      "answer": 1,
+      "explanation": "When being passed, maintain your speed or slow down slightly to allow the passing vehicle to complete the maneuver safely.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 179,
+      "category": "Defensive Driving",
+      "question": "Before changing lanes, you should:",
+      "options": ["Just turn on your signal", "Check mirrors, check your blind spot, signal, then change lanes when safe", "Look over your shoulder only", "Change lanes quickly"],
+      "answer": 1,
+      "explanation": "Before changing lanes: check mirrors, check your blind spot by looking over your shoulder, signal your intent, and change lanes only when it is safe.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 180,
+      "category": "Defensive Driving",
+      "question": "If you feel drowsy while driving, you should:",
+      "options": ["Turn up the radio", "Open the window for fresh air", "Pull over to a safe location and rest", "Drink a caffeinated beverage"],
+      "answer": 2,
+      "explanation": "If you feel drowsy, pull over to a safe location and rest. Drowsy driving is as dangerous as impaired driving. No amount of radio, open windows, or caffeine is a substitute for rest.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 181,
+      "category": "Pedestrians",
+      "question": "At a crosswalk without traffic signals, you must:",
+      "options": ["Yield to pedestrians only if they are in the crosswalk", "Yield to pedestrians who are crossing or about to cross", "Proceed at slow speed", "Stop only if a police officer is present"],
+      "answer": 1,
+      "explanation": "You must yield to pedestrians who are crossing or about to cross at a crosswalk, whether marked or unmarked, at any intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 182,
+      "category": "School Buses",
+      "question": "You do NOT need to stop for a school bus if:",
+      "options": ["The bus is on a two-lane road", "You are on a divided highway and the bus is on the opposite side of the median", "The bus has flashing red lights", "The bus has its stop arm extended"],
+      "answer": 1,
+      "explanation": "On a divided highway, vehicles approaching from the opposite direction do not need to stop if the emergency vehicle or school bus is on the other side of the median.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 183,
+      "category": "Graduated Driver License",
+      "question": "Iowa's GDL program has how many stages?",
+      "options": ["2", "3", "4", "5"],
+      "answer": 1,
+      "explanation": "Iowa's GDL program has 3 stages: Instruction Permit (age 14+), Intermediate License (age 16+), and Full License (age 17+).",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    },
+    {
+      "id": 184,
+      "category": "Impaired Driving",
+      "question": "Iowa's lookback period for OWI offenses means:",
+      "options": ["Only the last offense counts", "Offenses within 12 years count for enhanced penalties", "All past offenses count forever", "Only offenses in the last year count"],
+      "answer": 1,
+      "explanation": "Iowa's 12-year lookback period means prior OWI offenses within 12 years are used to determine enhanced penalties for subsequent offenses.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 185,
+      "category": "Traffic Signs",
+      "question": "A yellow diamond sign with a signal symbol ahead warns of:",
+      "options": ["Railroad crossing", "Traffic signal ahead", "Stop sign ahead", "Speed camera ahead"],
+      "answer": 1,
+      "explanation": "A yellow diamond sign with a traffic signal symbol warns of a traffic signal ahead. Be prepared to stop.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 186,
+      "category": "Traffic Signs",
+      "question": "A sign showing a merging arrow from the left warns of:",
+      "options": ["Traffic merging from the left", "Lane ends, merge right", "Highway exit ahead", "Passing zone"],
+      "answer": 0,
+      "explanation": "A sign with a merging arrow warns that traffic will be merging from the indicated direction. Be prepared to yield or adjust your position.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 187,
+      "category": "Traffic Signs",
+      "question": "What does a yellow diamond sign with a downward arrow on the left side indicate?",
+      "options": ["Keep right", "Keep left", "Pass on the left", "Lane ends on the left"],
+      "answer": 1,
+      "explanation": "A yellow diamond sign with a downward arrow on the left indicates keep left. Follow the direction of the arrow.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 188,
+      "category": "Traffic Signals",
+      "question": "What does a solid green traffic light mean?",
+      "options": ["Proceed without caution", "Go, but yield to vehicles and pedestrians in the intersection", "Slow down only", "Stop immediately"],
+      "answer": 1,
+      "explanation": "A solid green light means go, but only when the intersection is clear. Yield to vehicles and pedestrians already in the intersection.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 189,
+      "category": "Speed Limits",
+      "question": "In a construction zone, fines for speeding may be:",
+      "options": ["The same as regular fines", "Doubled or increased", "Lower than regular fines", "Not enforced"],
+      "answer": 1,
+      "explanation": "In construction zones, fines may be doubled or increased. Drive with extra caution and obey all posted speed limits in work zones.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 190,
+      "category": "Right of Way",
+      "question": "When two vehicles arrive at a four-way stop at the same time, which one should go first?",
+      "options": ["The one on the left", "The one on the right", "The one going straight", "The one that arrived first"],
+      "answer": 1,
+      "explanation": "When two vehicles arrive at the same time at a four-way stop, the driver on the right has the right-of-way and goes first.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 191,
+      "category": "Intersections",
+      "question": "A flashing yellow arrow at an intersection means you may:",
+      "options": ["Turn left without yielding", "Yield to oncoming traffic and pedestrians, then turn left", "Proceed straight only", "Turn left on red"],
+      "answer": 1,
+      "explanation": "A flashing yellow arrow means yield to oncoming traffic and pedestrians, then turn left proceeding with caution. Oncoming traffic has a green light.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 192,
+      "category": "Turning",
+      "question": "When turning right, you should position your vehicle:",
+      "options": ["In the left lane", "In the right lane, as close to the curb as practical", "In the middle of the road", "In the oncoming lane"],
+      "answer": 1,
+      "explanation": "When turning right, position your vehicle in the right lane, as close to the curb or right edge of the road as practical.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 193,
+      "category": "Passing",
+      "question": "When can you NOT pass on a multi-lane road?",
+      "options": ["Whenever there is a broken yellow line", "When a solid yellow line is on your side", "Whenever traffic is light", "Only at night"],
+      "answer": 1,
+      "explanation": "You cannot pass when a solid yellow line is on your side, regardless of whether it is a multi-lane road.",
+      "source": "Iowa Driver's Manual, Chapter 4"
+    },
+    {
+      "id": 194,
+      "category": "Following Distance",
+      "question": "When following a motorcycle, you should:",
+      "options": ["Follow at the normal distance", "Increase your following distance", "Tailgate to pressure them to move", "Pass immediately"],
+      "answer": 1,
+      "explanation": "Increase your following distance when following a motorcycle. Motorcycles can stop more quickly and are harder to see.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 195,
+      "category": "Parking",
+      "question": "Where is parking always prohibited?",
+      "options": ["Near a church", "On a crosswalk, in front of a driveway, on a sidewalk, or in an intersection", "Near a school", "On a flat road"],
+      "answer": 1,
+      "explanation": "Parking is always prohibited on crosswalks, in front of driveways, on sidewalks, and in intersections.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 196,
+      "category": "Emergency Vehicles",
+      "question": "When you hear a siren behind you but cannot see the emergency vehicle, you should:",
+      "options": ["Ignore it", "Pull to the right and stop", "Continue driving normally", "Speed up to locate it"],
+      "answer": 1,
+      "explanation": "Even if you cannot see the emergency vehicle, if you hear a siren, pull to the right and stop. The vehicle may be approaching from a direction you cannot see.",
+      "source": "Iowa Driver's Manual, Chapter 2"
+    },
+    {
+      "id": 197,
+      "category": "Impaired Driving",
+      "question": "What happens if you are under 21 and caught driving with a BAC of 0.02% or higher in Iowa?",
+      "options": ["Nothing", "60-day license revocation for first violation", "Only a warning", "License suspended for 1 year"],
+      "answer": 1,
+      "explanation": "Drivers under 21 with BAC of 0.02% or higher face a 60-day license revocation for first violation. Second violation: 90-day revocation.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 198,
+      "category": "Defensive Driving",
+      "question": "To drive defensively means to:",
+      "options": ["Drive aggressively to stay safe", "Anticipate hazards and take action to avoid accidents", "Always drive in the left lane", "Only follow traffic laws when police are visible"],
+      "answer": 1,
+      "explanation": "Defensive driving means anticipating potential hazards and taking action to avoid accidents, even when the other driver may be at fault.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 199,
+      "category": "Sharing the Road",
+      "question": "When sharing the road with farm equipment, you should:",
+      "options": ["Pass quickly to avoid delays", "Be patient, do not pass until it is safe, and watch for wide loads", "Honk to alert them", "Follow closely behind"],
+      "answer": 1,
+      "explanation": "Farm equipment moves slowly and may be wider than regular vehicles. Be patient, do not pass until it is safe and legal, and watch for wide loads.",
+      "source": "Iowa Driver's Manual, Chapter 5"
+    },
+    {
+      "id": 200,
+      "category": "Graduated Driver License",
+      "question": "What must you complete before applying for an intermediate license in Iowa?",
+      "options": ["Only pass the knowledge test", "Complete an Iowa-approved driver education course", "Only complete 10 hours of driving", "No requirements needed"],
+      "answer": 1,
+      "explanation": "You must complete an Iowa-approved driver education course, hold your permit for 12 months, and complete 20 hours of supervised driving before applying for an intermediate license.",
+      "source": "Iowa Driver's Manual, Chapter 1"
+    }
+  ]
+}

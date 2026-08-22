@@ -1,0 +1,204 @@
+{
+  "signs": [
+    {
+      "id": "stop",
+      "name": "Stop Sign",
+      "shape": "octagon",
+      "color": "red",
+      "meaning": "Come to a complete stop. Yield the right-of-way before proceeding.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "yield",
+      "name": "Yield Sign",
+      "shape": "triangle-down",
+      "color": "red",
+      "meaning": "Slow down and be prepared to stop. Yield the right-of-way to other traffic.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "speed-limit-25",
+      "name": "Speed Limit 25",
+      "shape": "rectangle-vertical",
+      "color": "white",
+      "meaning": "Maximum speed limit is 25 mph.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "speed-limit-55",
+      "name": "Speed Limit 55",
+      "shape": "rectangle-vertical",
+      "color": "white",
+      "meaning": "Maximum speed limit is 55 mph.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "speed-limit-70",
+      "name": "Speed Limit 70",
+      "shape": "rectangle-vertical",
+      "color": "white",
+      "meaning": "Maximum speed limit is 70 mph.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "no-passing",
+      "name": "No Passing Zone",
+      "shape": "pennant",
+      "color": "yellow",
+      "meaning": "You may not pass other vehicles in this zone.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "do-not-enter",
+      "name": "Do Not Enter",
+      "shape": "rectangle-horizontal",
+      "color": "red",
+      "meaning": "Do not enter this road. You are going the wrong way.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "wrong-way",
+      "name": "Wrong Way",
+      "shape": "rectangle-horizontal",
+      "color": "red",
+      "meaning": "You are driving against traffic. Stop immediately and turn around.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "pedestrian-crossing",
+      "name": "Pedestrian Crossing",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Pedestrian crossing ahead. Be prepared to yield to pedestrians.",
+      "category": "Warning"
+    },
+    {
+      "id": "school-zone",
+      "name": "School Zone",
+      "shape": "pentagon",
+      "color": "yellow-green",
+      "meaning": "School zone ahead. Reduce speed and watch for children.",
+      "category": "Warning"
+    },
+    {
+      "id": "railroad-crossing-advance",
+      "name": "Railroad Crossing Advance Warning",
+      "shape": "circle",
+      "color": "yellow",
+      "meaning": "Railroad crossing ahead. Slow down and be prepared to stop.",
+      "category": "Warning"
+    },
+    {
+      "id": "crossbuck",
+      "name": "Railroad Crossbuck",
+      "shape": "crossbuck",
+      "color": "white",
+      "meaning": "Railroad crossing. Treat as yield sign - slow down and check for trains.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "curve-ahead",
+      "name": "Curve Ahead",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Road curves ahead. Reduce speed before entering the curve.",
+      "category": "Warning"
+    },
+    {
+      "id": "deer-crossing",
+      "name": "Deer Crossing",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Wild animals may cross the road. Be alert, especially at dawn and dusk.",
+      "category": "Warning"
+    },
+    {
+      "id": "construction-zone",
+      "name": "Construction Zone",
+      "shape": "diamond",
+      "color": "orange",
+      "meaning": "Construction zone ahead. Slow down and obey all signs.",
+      "category": "Work Zone"
+    },
+    {
+      "id": "merge-right",
+      "name": "Merge Right",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Lane ends ahead. Merge to the right.",
+      "category": "Warning"
+    },
+    {
+      "id": "two-way-traffic",
+      "name": "Two-Way Traffic",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Two-way traffic ahead. Stay in your lane.",
+      "category": "Warning"
+    },
+    {
+      "id": "hill-steep",
+      "name": "Steep Hill",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Steep grade ahead. Use low gear and reduce speed.",
+      "category": "Warning"
+    },
+    {
+      "id": "traffic-signal-ahead",
+      "name": "Traffic Signal Ahead",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Traffic signal ahead. Be prepared to stop.",
+      "category": "Warning"
+    },
+    {
+      "id": "bicycle-crossing",
+      "name": "Bicycle Crossing",
+      "shape": "diamond",
+      "color": "yellow",
+      "meaning": "Bicycle crossing ahead. Share the road with cyclists.",
+      "category": "Warning"
+    },
+    {
+      "id": "slow-moving-vehicle",
+      "name": "Slow Moving Vehicle Emblem",
+      "shape": "triangle",
+      "color": "orange",
+      "meaning": "Vehicle traveling 35 mph or less. Reduce speed and pass carefully.",
+      "category": "Warning"
+    },
+    {
+      "id": "no-left-turn",
+      "name": "No Left Turn",
+      "shape": "rectangle",
+      "color": "white",
+      "meaning": "Left turn is prohibited at this intersection.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "no-u-turn",
+      "name": "No U-Turn",
+      "shape": "rectangle",
+      "color": "white",
+      "meaning": "U-turn is prohibited at this location.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "one-way",
+      "name": "One Way",
+      "shape": "rectangle",
+      "color": "white",
+      "meaning": "Traffic flows in one direction only.",
+      "category": "Regulatory"
+    },
+    {
+      "id": "keep-right",
+      "name": "Keep Right",
+      "shape": "rectangle",
+      "color": "white",
+      "meaning": "Keep to the right of the island or divider.",
+      "category": "Regulatory"
+    }
+  ]
+}

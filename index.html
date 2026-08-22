@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iowa Learner's Permit Study App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">Iowa Permit Prep</h1>
+            <p class="subtitle">Iowa Driver's Manual Study Tool</p>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-btn active" data-view="dashboard" aria-label="Dashboard">
+            <span class="nav-icon">&#127968;</span><span class="nav-text">Home</span>
+        </button>
+        <button class="nav-btn" data-view="study" aria-label="Study Mode">
+            <span class="nav-icon">&#128214;</span><span class="nav-text">Study</span>
+        </button>
+        <button class="nav-btn" data-view="practice" aria-label="Practice Mode">
+            <span class="nav-icon">&#9999;</span><span class="nav-text">Practice</span>
+        </button>
+        <button class="nav-btn" data-view="mock" aria-label="Mock Permit Test">
+            <span class="nav-icon">&#128203;</span><span class="nav-text">Mock Test</span>
+        </button>
+        <button class="nav-btn" data-view="review" aria-label="Review Missed">
+            <span class="nav-icon">&#128260;</span><span class="nav-text">Review</span>
+        </button>
+        <button class="nav-btn" data-view="progress" aria-label="Progress">
+            <span class="nav-icon">&#128202;</span><span class="nav-text">Progress</span>
+        </button>
+        <button class="nav-btn" data-view="settings" aria-label="Settings">
+            <span class="nav-icon">&#9881;</span><span class="nav-text">Settings</span>
+        </button>
+    </nav>
+
+    <main class="main" id="mainContent">
+        <div class="view active" id="dashboardView">
+            <div class="dashboard-header">
+                <h2>Welcome Back</h2>
+                <p class="date-display" id="todayDate"></p>
+            </div>
+            <div class="card daily-goal-card">
+                <h3>Today's Progress</h3>
+                <div class="daily-progress">
+                    <div class="daily-numbers">
+                        <span id="dailyCount">0</span> / <span id="dailyGoalDisplay">20</span> questions
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="dailyProgressBar" style="width: 0%"></div>
+                    </div>
+                    <p class="daily-message" id="dailyMessage">Complete 20 questions today to reach your goal!</p>
+                </div>
+            </div>
+            <div class="card readiness-card">
+                <h3>Test Readiness Indicator</h3>
+                <div class="readiness-display">
+                    <div class="readiness-circle" id="readinessCircle">
+                        <span class="readiness-percent" id="readinessPercent">0%</span>
+                    </div>
+                    <div class="readiness-details" id="readinessDetails">
+                        <p>Start studying to see your readiness!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card streak-card">
+                <h3>Study Streak</h3>
+                <div class="streak-display">
+                    <div class="streak-number">
+                        <span id="currentStreak">0</span>
+                        <span class="streak-label">day streak</span>
+                    </div>
+                    <div class="streak-best">Best: <span id="bestStreak">0</span> days</div>
+                </div>
+                <div class="two-week-calendar" id="twoWeekCalendar"></div>
+            </div>
+            <div class="card stats-card">
+                <h3>Quick Stats</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-value" id="totalAnswered">0</span>
+                        <span class="stat-label">Answered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="overallAccuracy">0%</span>
+                        <span class="stat-label">Accuracy</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="questionsMissedCount">0</span>
+                        <span class="stat-label">Missed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="mockTestsCompleted">0</span>
+                        <span class="stat-label">Mock Tests</span>
+                    </div>
+                </div>
+            </div>
+            <div class="action-grid">
+                <button class="action-btn study-btn" onclick="switchView('study')">
+                    <span class="action-icon">&#128214;</span>
+                    <span class="action-text">Study</span>
+                    <span class="action-desc">Learn with instant feedback</span>
+                </button>
+                <button class="action-btn practice-btn" onclick="switchView('practice')">
+                    <span class="action-icon">&#9999;</span>
+                    <span class="action-text">Practice</span>
+                    <span class="action-desc">Randomized 20-question quiz</span>
+                </button>
+                <button class="action-btn mock-btn" onclick="startMockTest()">
+                    <span class="action-icon">&#128203;</span>
+                    <span class="action-text">Mock Permit Test</span>
+                    <span class="action-desc">Simulate the real 35-question test</span>
+                </button>
+                <button class="action-btn review-btn" onclick="startReviewMissed()">
+                    <span class="action-icon">&#128260;</span>
+                    <span class="action-text">Review Missed</span>
+                    <span class="action-desc">Practice questions you missed</span>
+                </button>
+                <button class="action-btn weak-btn" onclick="startWeakAreas()">
+                    <span class="action-icon">&#127919;</span>
+                    <span class="action-text">Weak Areas</span>
+                    <span class="action-desc">Focus on low-scoring topics</span>
+                </button>
+            </div>
+            <div class="card category-card">
+                <h3>Category Performance</h3>
+                <div class="category-list" id="categoryPerformance">
+                    <p class="empty-state">Complete some questions to see your category performance!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="view" id="studyView">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="switchView('dashboard')">&larr; Back</button>
+                <h2>Study Mode</h2>
+                <div class="quiz-counter" id="studyCounter"></div>
+            </div>
+            <div class="quiz-container" id="studyContainer">
+                <div class="question-display" id="studyQuestion"></div>
+                <div class="options-list" id="studyOptions"></div>
+                <div class="feedback-area hidden" id="studyFeedback"></div>
+                <div class="quiz-actions">
+                    <button class="next-btn hidden" id="studyNext" onclick="nextStudyQuestion()">Next Question &rarr;</button>
+                </div>
+            </div>
+            <div class="quiz-footer"><button class="quit-btn" onclick="switchView('dashboard')">Quit</button></div>
+        </div>
+
+        <div class="view" id="practiceView">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="switchView('dashboard')">&larr; Back</button>
+                <h2>Practice Quiz</h2>
+                <div class="quiz-counter" id="practiceCounter">1 / 20</div>
+            </div>
+            <div class="quiz-container" id="practiceContainer">
+                <div class="question-display" id="practiceQuestion"></div>
+                <div class="options-list" id="practiceOptions"></div>
+                <div class="feedback-area hidden" id="practiceFeedback"></div>
+                <div class="quiz-actions">
+                    <button class="next-btn hidden" id="practiceNext" onclick="nextPracticeQuestion()">Next Question &rarr;</button>
+                </div>
+            </div>
+            <div class="quiz-footer">
+                <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="practiceProgressFill" style="width:0%"></div></div>
+                <button class="quit-btn" onclick="switchView('dashboard')">Quit</button>
+            </div>
+        </div>
+
+        <div class="view" id="practiceResultsView">
+            <div class="results-container">
+                <h2>Practice Quiz Results</h2>
+                <div class="results-score" id="practiceResultsScore"></div>
+                <div class="results-details" id="practiceResultsDetails"></div>
+                <div class="results-missed" id="practiceResultsMissed"></div>
+                <div class="results-actions">
+                    <button class="action-btn practice-btn" onclick="retryMissedPractice()">Retry Missed Questions</button>
+                    <button class="action-btn" onclick="startPractice()">New Practice Quiz</button>
+                    <button class="action-btn" onclick="switchView('dashboard')">Back to Home</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="view" id="mockView">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="exitMockTest()">&larr; Back</button>
+                <h2>Mock Permit Test</h2>
+                <div class="quiz-counter" id="mockCounter">1 / 35</div>
+            </div>
+            <div class="quiz-container" id="mockContainer">
+                <div class="question-display" id="mockQuestion"></div>
+                <div class="options-list" id="mockOptions"></div>
+                <div class="quiz-actions">
+                    <button class="next-btn" id="mockNext" onclick="nextMockQuestion()">Next Question &rarr;</button>
+                </div>
+            </div>
+            <div class="quiz-footer">
+                <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="mockProgressFill" style="width:0%"></div></div>
+                <button class="quit-btn" onclick="exitMockTest()">Quit</button>
+            </div>
+        </div>
+
+        <div class="view" id="mockResultsView">
+            <div class="results-container">
+                <h2>Mock Permit Test Results</h2>
+                <div class="results-score" id="mockResultsScore"></div>
+                <div class="results-status" id="mockResultsStatus"></div>
+                <div class="results-details" id="mockResultsDetails"></div>
+                <div class="results-missed" id="mockResultsMissed"></div>
+                <div class="results-actions">
+                    <button class="action-btn mock-btn" onclick="startMockTest()">Retake Test</button>
+                    <button class="action-btn" onclick="switchView('dashboard')">Back to Home</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="view" id="reviewView">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="switchView('dashboard')">&larr; Back</button>
+                <h2>Review Missed Questions</h2>
+                <div class="quiz-counter" id="reviewCounter"></div>
+            </div>
+            <div class="empty-state-container hidden" id="reviewEmpty">
+                <div class="empty-state">
+                    <span class="empty-icon">&#127881;</span>
+                    <h3>No Missed Questions!</h3>
+                    <p>You haven't missed any questions yet, or you've mastered them all.</p>
+                    <button class="action-btn" onclick="switchView('dashboard')">Back to Home</button>
+                </div>
+            </div>
+            <div class="quiz-container" id="reviewContainer">
+                <div class="question-display" id="reviewQuestion"></div>
+                <div class="options-list" id="reviewOptions"></div>
+                <div class="feedback-area hidden" id="reviewFeedback"></div>
+                <div class="quiz-actions">
+                    <button class="next-btn hidden" id="reviewNext" onclick="nextReviewQuestion()">Next Question &rarr;</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="view" id="progressView">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="switchView('dashboard')">&larr; Back</button>
+                <h2>Progress Dashboard</h2>
+            </div>
+            <div class="progress-dashboard">
+                <div class="card">
+                    <h3>Overall Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item"><span class="stat-value" id="pTotalAnswered">0</span><span class="stat-label">Total Answered</span></div>
+                        <div class="stat-item"><span class="stat-value" id="pAccuracy">0%</span><span class="stat-label">Accuracy</span></div>
+                        <div class="stat-item"><span class="stat-value" id="pCorrect">0</span><span class="stat-label">Correct</span></div>
+                        <div class="stat-item"><span class="stat-value" id="pIncorrect">0</span><span class="stat-label">Incorrect</span></div>
+                    </div>
+                </div>
+                <div class="card"><h3>Category Performance</h3><div id="progressCategoryBreakdown"></div></div>
+                <div class="card"><h3>Best &amp; Weakest Categories</h3><div id="progressBestWorst"></div></div>
+                <div class="card"><h3>Mock Test History</h3><div id="progressMockHistory"><p class="empty-state">No mock tests completed yet.</p></div></div>
+                <div class="card"><h3>Recent Practice Scores</h3><div id="progressRecentScores"><p class="empty-state">No practice tests completed yet.</p></div></div>
+            </div>
+        </div>
+
+        <div class="view" id="settingsView">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="switchView('dashboard')">&larr; Back</button>
+                <h2>Settings</h2>
+            </div>
+            <div class="settings-container">
+                <div class="card">
+                    <h3>Daily Goal</h3>
+                    <div class="setting-item">
+                        <label for="dailyGoalInput">Questions per day:</label>
+                        <input type="number" id="dailyGoalInput" min="5" max="100" value="20">
+                    </div>
+                    <button class="save-btn" onclick="saveDailyGoal()">Save Goal</button>
+                </div>
+                <div class="card danger-zone">
+                    <h3>Reset Options</h3>
+                    <div class="setting-item">
+                        <button class="reset-btn" onclick="resetProgress()">Reset Progress</button>
+                        <p>Clear all scores and statistics.</p>
+                    </div>
+                    <div class="setting-item">
+                        <button class="reset-btn" onclick="resetMissed()">Reset Missed Questions</button>
+                        <p>Clear your missed questions list.</p>
+                    </div>
+                    <div class="setting-item">
+                        <button class="reset-btn" onclick="resetStreak()">Reset Streak</button>
+                        <p>Reset your study streak to zero.</p>
+                    </div>
+                    <div class="setting-item">
+                        <button class="reset-btn danger" onclick="resetAll()">Reset Everything</button>
+                        <p class="danger-text">This will delete ALL your progress data. This cannot be undone.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>About</h3>
+                    <p>This app is designed to help you prepare for the Iowa learner's permit knowledge test based on the official Iowa Driver's Manual.</p>
+                    <p><strong>Test Facts:</strong> 35 questions | Need 28 correct (80%) to pass | No time limit</p>
+                    <p><strong>Source:</strong> Iowa DOT Driver's Manual</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal hidden" id="confirmModal">
+        <div class="modal-content">
+            <h3 id="modalTitle">Confirm</h3>
+            <p id="modalMessage">Are you sure?</p>
+            <div class="modal-actions">
+                <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+                <button class="confirm-btn" id="modalConfirmBtn">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast hidden" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
